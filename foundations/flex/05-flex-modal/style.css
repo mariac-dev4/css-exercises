@@ -78,15 +78,9 @@ button.cancel {
   align-items: center;
   font-weight: bold;
   font-size:large;
-  flex: 1;
-}
-
-.info {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px;
+  margin-bottom: 8px;
 }
 
 .text {
-  margin: 3px 0 12px;
+  margin-bottom: 16px;
 }
